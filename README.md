@@ -1,3 +1,6 @@
+> Cloud LaTeX が使う非公開ビルドです。[y-crdt/yrb](https://github.com/y-crdt/yrb) 0.7.0 を yrs 0.27.4 に対応させています。
+> ルート直下の `Y::XMLElement` と `Y::XMLText` は使えません（`get_xml_fragment` を使う）。RubyGems には公開しません。
+
 <p align="center">
   <img alt="Yrb" src="./docs/assets/logo.png" width="300" />
 </p>

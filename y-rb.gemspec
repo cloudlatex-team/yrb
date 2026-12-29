@@ -20,7 +20,7 @@ Gem::Specification.new do |spec|
   # https://github.com/rubygems/rubygems/pull/5852#issuecomment-1231118509
   spec.required_rubygems_version = ">= 3.3.22"
 
-  spec.metadata["allowed_push_host"] = "https://rubygems.org"
+  spec.metadata["allowed_push_host"] = "https://example.invalid"
 
   spec.metadata["homepage_uri"] = spec.homepage
   spec.metadata["source_code_uri"] = "https://github.com/y-crdt/yrb"
@@ -37,7 +37,7 @@ Gem::Specification.new do |spec|
   spec.metadata["rubygems_mfa_required"] = "true"
 
   spec.add_dependency "rake", "~> 13.2"
-  spec.add_dependency "rb_sys", "~> 0.9.110"
+  spec.add_dependency "rb_sys", "~> 0.9.130"
 
   spec.add_development_dependency "base64"
   spec.add_development_dependency "rake-compiler", "~> 1.3.0"
